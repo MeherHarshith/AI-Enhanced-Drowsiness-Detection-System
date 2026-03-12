@@ -1,0 +1,15 @@
+# Core vision & ML
+opencv-python>=4.8.0
+dlib>=19.24.0
+imutils>=0.5.4
+numpy>=1.24.0
+scipy>=1.11.0
+
+# Deep learning (optional — needed only for train_cnn.py / CNNEyeClassifier)
+tensorflow>=2.13.0
+
+# Audio alerts
+pygame>=2.5.0
+
+# Utilities
+pytest>=7.4.0
